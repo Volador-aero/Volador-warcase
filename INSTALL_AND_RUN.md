@@ -4,7 +4,7 @@ This document provides a comprehensive guide on how to set up the system prerequ
 
 ---
 
-## 1. System Requirements & Dependency Versions
+## 1. System Requirements & Dependency Versions.
 
 The following software versions must be used to ensure full compatibility with the autonomy stack:
 
