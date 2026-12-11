@@ -1,7 +1,7 @@
 tracker_node:
   ros__parameters:
     use_sim_time: true
-    image_topic: "/camera/image"
+    image_topic: "/camera"
     tracker_type: "ByteTrack"
 
     # Track lifecycle

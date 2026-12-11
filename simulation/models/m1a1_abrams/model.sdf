@@ -15,7 +15,7 @@
 
           <mesh>
 
-            <uri>meshes/m1a1_abrams.glb</uri>
+            <uri>meshes/m1a1_abrams.obj</uri>
 
             <scale>8 8 8</scale>
 
